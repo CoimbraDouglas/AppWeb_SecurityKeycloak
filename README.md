@@ -2,7 +2,8 @@
 
 Este projeto é um exemplo prático de integração entre **Spring Boot (3+)**, **JWT (JSON Web Token)** e **Keycloak (21+)** para autenticação e autorização de APIs REST.  
 O objetivo é demonstrar como proteger endpoints com diferentes níveis de acesso (público, autenticado e administrador) utilizando **OAuth2 Resource Server** e **Keycloak** como Authorization Server.
-Esse projeto como atividade da disciplina **Arquitetura de Aplicacoes Web** ministrada pelo professor Leonardo Vieira do curso Análise e Desenvolvimento de Sistemas por Douglas Coimbra.
+
+Esse projeto foi desenvolvido como atividade da disciplina **Arquitetura de Aplicacoes Web** ministrada pelo professor Leonardo Vieira do curso Análise e Desenvolvimento de Sistemas por Douglas Coimbra.
 
 ---
 
