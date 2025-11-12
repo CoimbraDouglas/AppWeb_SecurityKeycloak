@@ -199,6 +199,7 @@ Acesso restrito a admins
 ---
 
 🧰 Dicas Úteis
+
 Caso use o IntelliJ ou VS Code, verifique se o JDK 17+ está configurado.
 
 Para atualizar tokens, utilize o endpoint de refresh do Keycloak.
@@ -208,9 +209,11 @@ Logs de autenticação podem ser verificados no console da aplicação Spring Bo
 ---
 
 📄 Licença
-Este projeto é livre para uso educacional e pode ser adaptado conforme suas necessidades.
+
+Este projeto é livre para uso educacional e pode ser adaptado conforme suas necessidades. Aproveite.
 
 ---
 
 👨‍💻 Autor
-Desenvolvido por Douglas Coimbra
+
+Desenvolvido por **Douglas Coimbra**
