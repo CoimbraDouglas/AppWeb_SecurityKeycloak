@@ -22,6 +22,7 @@ O objetivo é demonstrar como proteger endpoints com diferentes níveis de acess
 ## ⚙️ Configuração do Keycloak
 
 ### 1. Instalar e Iniciar o Keycloak
+
 Baixe e execute o Keycloak localmente.  
 
 Exemplo (no diretório descompactado do Keycloak):
@@ -36,14 +37,15 @@ Por padrão, o Keycloak ficará disponível em:
 👉 http://localhost:8080
 ```
 
-2. Criar um Realm
+### 2. Criar um Realm
+
 Acesse o console de administração: http://localhost:8080
 
 Faça login com o usuário administrador criado na instalação
 
 Crie um novo Realm chamado: demo
 
-3. Criar um Client
+### 3. Criar um Client
    
 Dentro do Realm demo, vá até Clients → Create
 
@@ -59,14 +61,16 @@ Valid Redirect URIs: http://localhost:8080/*
 
 Salve e gere o Client Secret
 
-4. Criar Roles
+### 4. Criar Roles
+
 Vá em Realm Roles → Add Role
 
 user
 
 admin
 
-5. Criar Usuários
+### 5. Criar Usuários
+
 Vá em Users → Add User
 
 Crie um usuário user_demo
@@ -79,7 +83,8 @@ user_demo → role user
 
 admin_demo → role admin
 
-6. Obter o Issuer URI
+### 6. Obter o Issuer URI
+
 Após salvar tudo, copie o valor do Issuer URI do Realm:
 
 ```
@@ -91,7 +96,7 @@ http://localhost:8080/realms/demo
 
 ---
 
-🧩 Configuração do Projeto Spring Boot
+## 🧩 Configuração do Projeto Spring Boot
 
 Estrutura de Pastas
 ```
@@ -110,7 +115,8 @@ src/
 ```
 ---
 
-▶️ Como Rodar a Aplicação
+## ▶️ Como Rodar a Aplicação
+
 Certifique-se de que o Keycloak está rodando localmente.
 
 Configure corretamente o issuer-uri no application.yml.
@@ -153,7 +159,8 @@ Copie o valor do access_token.
 
 ---
 
-🧪 Testando os Endpoints
+## 🧪 Testando os Endpoints
+
 Use o Bearer Token no cabeçalho das requisições:
 
 ```
@@ -198,7 +205,7 @@ Acesso restrito a admins
 
 ---
 
-🧰 Dicas Úteis
+## 🧰 Dicas Úteis
 
 Caso use o IntelliJ ou VS Code, verifique se o JDK 17+ está configurado.
 
@@ -208,12 +215,12 @@ Logs de autenticação podem ser verificados no console da aplicação Spring Bo
 
 ---
 
-📄 Licença
+## 📄 Licença
 
 Este projeto é livre para uso educacional e pode ser adaptado conforme suas necessidades. Aproveite.
 
 ---
 
-👨‍💻 Autor
+## 👨‍💻 Autor
 
 Desenvolvido por **Douglas Coimbra**
